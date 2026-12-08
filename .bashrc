@@ -6,6 +6,11 @@ source ${TOPLEVEL}/.bash/environment
 source ${TOPLEVEL}/.bash/aliases
 source ${TOPLEVEL}/.bash/completion
 
+# fzf
+if [ $(command -v fzf) ]; then
+    eval "$(fzf --bash)"
+fi
+
 # direnv
 if [ $(command -v direnv) ]; then
     eval "$(direnv hook bash)"
