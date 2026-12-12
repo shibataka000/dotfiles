@@ -2,9 +2,10 @@
 
 # source other files
 TOPLEVEL="$(git -C "$(dirname "$(realpath "${BASH_SOURCE[0]}")")" rev-parse --show-toplevel)"
-source ${TOPLEVEL}/.bash/environment
-source ${TOPLEVEL}/.bash/aliases
-source ${TOPLEVEL}/.bash/completion
+source ${TOPLEVEL}/.bash/environment.sh
+source ${TOPLEVEL}/.bash/functions.sh
+source ${TOPLEVEL}/.bash/aliases.sh
+source ${TOPLEVEL}/.bash/completion.sh
 
 # fzf
 if [ $(command -v fzf) ]; then

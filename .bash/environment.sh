@@ -4,7 +4,8 @@
 export AWS_PROFILE="default"
 
 # fzf
-export FZF_DEFAULT_OPTS="--bind='ctrl-k:kill-line' --popup=80%"
+export FZF_DEFAULT_OPTS="--bind='ctrl-k:kill-line' --layout=reverse --popup=80%"
+export FZF_ALT_C_COMMAND="find ${HOME}/github.com -mindepth 2 -maxdepth 2 -type d"
 
 # go
 export PATH="${PATH}:/usr/local/go/bin"
@@ -18,9 +19,6 @@ export KUBECTL_EXTERNAL_DIFF="diff -u -N --color=auto"
 
 # python
 export PIPENV_VENV_IN_PROJECT="true"
-
-# tools
-export PATH="${PATH}:${HOME}/github.com/shibataka000/tools"
 
 # XDG Base Directory
 export XDG_CONFIG_HOME="${HOME}/.config"
