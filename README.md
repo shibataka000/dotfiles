@@ -7,7 +7,7 @@
 make install
 
 # Update bashrc.
-echo ". $(pwd)/.bash/.bashrc" >> ${HOME}/.bashrc
+echo ". $(pwd)/.bashrc" >> ${HOME}/.bashrc
 
 # Update gitconfig.
 $ cat <<EOF >> ${HOME}/.gitconfig
