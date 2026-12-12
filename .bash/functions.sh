@@ -2,7 +2,7 @@
 
 # Change repository.
 cr() {
-    cd "$(find "${HOME}/github.com" -mindepth 2 -maxdepth 2 -type d | fzf)"
+    cd "$(find "${HOME}/github.com" -mindepth 2 -maxdepth 2 -type d | fzf)" || return
 }
 
 # Compare manifests built by kustomize from two different references in a github repository.
