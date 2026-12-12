@@ -2,7 +2,7 @@
 
 # Change repository.
 cr() {
-    cd "$(find ${HOME}/github.com -mindepth 2 -maxdepth 2 -type d | fzf)"
+    cd "$(find "${HOME}/github.com" -mindepth 2 -maxdepth 2 -type d | fzf)" || return
 }
 
 # Compare manifests built by kustomize from two different references in a github repository.
@@ -14,7 +14,7 @@ kdiff() {
     local kustomize_build="kustomize build --enable-alpha-plugins"
 
     echo "$ diff <(${kustomize_build} ${url}?ref=${ref1}) <(${kustomize_build} ${url}?ref=${ref2})"
-    diff -u -N --color=auto <(${kustomize_build} "${url}?ref=${REF1}") <(${kustomize_build} "${url}?ref=${ref2}")
+    diff -u -N --color=auto <(${kustomize_build} "${url}?ref=${ref1}") <(${kustomize_build} "${url}?ref=${ref2}")
 }
 
 # Install Atlassian Command Line Interface.

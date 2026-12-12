@@ -8,4 +8,4 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Run ShellCheck
-        run: find . -name *.sh -o -name .bashrc | xargs shellcheck
+        run: find . \( -name '*.sh' -o -name .bashrc \) -print0 | xargs -0 shellcheck
