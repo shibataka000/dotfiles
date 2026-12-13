@@ -3,6 +3,9 @@
 # aws
 export AWS_PROFILE="default"
 
+# claude
+export CLAUDE_CODE_PLUGIN_DIRS="${HOME}/.agents"
+
 # fzf
 export FZF_DEFAULT_OPTS="--bind='ctrl-k:kill-line' --layout=reverse --popup=80%"
 export FZF_ALT_C_COMMAND="find ${HOME}/github.com -mindepth 2 -maxdepth 2 -type d"
