@@ -30,11 +30,13 @@ format = "[@$hostname]($style) "
 style = "bold green"
 
 [aws]
+symbol = "☁️ "
 style = "bold #FFA500"
 force_display = true
 
 [kubernetes]
 disabled = false
+symbol = "☸️ "
 format = "on [$symbol$context(\\($namespace\\))]($style) "
 style = "bold cyan"
 
