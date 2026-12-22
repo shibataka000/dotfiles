@@ -8,6 +8,7 @@ $git_branch\
 $git_commit\
 $git_state\
 $git_status\
+${env_var.DD_ORG}\
 $python\
 $cmd_duration\
 $line_break\
@@ -47,3 +48,9 @@ python_binary = "python3"
 [character]
 success_symbol = "[\\$](bold blue)"
 error_symbol = "[\\$](bold red)"
+
+[env_var.DD_ORG]
+symbol = "🐶 "
+format = "on [$symbol$env_value]($style) "
+variable = 'DD_ORG'
+style = "bold purple"
