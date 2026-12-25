@@ -44,6 +44,15 @@ build: .copilot/completion.bash $(addprefix .kubectl-plugin-completion/kubectl_c
 	echo "#!/usr/bin/env sh\n$(shell echo $(@F) | sed -e 's/kubectl_complete-/kubectl-/') __complete \"\$$@\"" > $@
 	chmod +x $@
 
+BACKUP_TARGETS := \
+	dconf.ini
+
+.PHONY: backup
+backup: $(BACKUP_TARGETS)
+
+dconf.ini: FORCE
+	dconf dump /org/gnome/terminal/ > $@
+
 .PHONY: clean
 clean:
 	$(RM) .kubectl-plugin-completion/*
