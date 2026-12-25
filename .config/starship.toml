@@ -28,7 +28,7 @@ format = "[@$hostname]($style) "
 [aws]
 force_display = true
 style = "bold #d08770" # nord12
-symbol = "☁️ "
+symbol = "⛅ "
 
 [kubernetes]
 disabled = false
