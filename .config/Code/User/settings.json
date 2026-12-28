@@ -51,7 +51,6 @@
         "*": false
     },
     "go.toolsManagement.autoUpdate": true,
-    "go.useLanguageServer": true,
     "scm.repositories.selectionMode": "single",
     "search.exclude": {
         "**/.venv": true
