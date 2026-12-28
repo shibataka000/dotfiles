@@ -51,6 +51,7 @@
         "*": false
     },
     "go.toolsManagement.autoUpdate": true,
+    "remote.restoreForwardedPorts": false,
     "scm.repositories.selectionMode": "single",
     "search.exclude": {
         "**/.venv": true
