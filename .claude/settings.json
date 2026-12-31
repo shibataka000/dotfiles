@@ -1,9 +1,4 @@
 {
-  "statusLine": {
-    "type": "command",
-    "command": "ccusage claude statusline"
-  },
-  "tui": "fullscreen",
   "model": "sonnet",
   "hooks": {
     "Notification": [
@@ -26,5 +21,11 @@
         ]
       }
     ]
-  }
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "ccusage claude statusline"
+  },
+  "tui": "fullscreen",
+  "theme": "auto"
 }
