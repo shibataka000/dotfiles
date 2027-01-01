@@ -24,7 +24,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "ccusage claude statusline"
+    "command": "${HOME}/github.com/shibataka000/dotfiles/.claude/statusline.sh"
   },
   "tui": "fullscreen",
   "theme": "auto"
