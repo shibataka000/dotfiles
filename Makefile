@@ -7,7 +7,6 @@ INSTALL_TARGETS := \
 	$(HOME)/.config/starship.toml \
 	$(HOME)/.config/tmux/tmux.conf \
 	$(HOME)/.config/uv/uv.toml \
-	$(HOME)/.copilot/hooks/notify-send.json \
 	$(HOME)/.copilot/settings.json \
 	$(HOME)/.grip/settings.py \
 	$(HOME)/.npmrc \
