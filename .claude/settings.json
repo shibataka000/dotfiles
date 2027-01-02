@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "notify-send --app-name 'Claude Code' 'Notification'"
+            "command": "agent-notify claude"
           }
         ]
       }
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "notify-send --app-name 'Claude Code' 'Stop'"
+            "command": "agent-notify claude"
           }
         ]
       }
