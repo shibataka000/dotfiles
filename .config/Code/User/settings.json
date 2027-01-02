@@ -59,5 +59,6 @@
     "security.workspace.trust.enabled": false,
     "workbench.editor.decorations.badges": false,
     "workbench.editor.decorations.colors": false,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
     "workbench.startupEditor": "newUntitledFile"
 }
